@@ -85,7 +85,7 @@ Material:
     - _Cutoff: 0
     - _DstBlend: 10
     - _EnvironmentReflections: 1
-    - _FoamThickness: 2.26
+    - _FoamThickness: 0
     - _GlossMapScale: 0
     - _Glossiness: 0
     - _GlossyReflections: 0
@@ -100,12 +100,13 @@ Material:
     - _SpecularHighlights: 1
     - _SrcBlend: 5
     - _Surface: 1
-    - _Thickness: 0.14
+    - _Thickness: 0.33
     - _WorkflowMode: 1
     - _ZWrite: 0
     m_Colors:
     - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
-    - _Color: {r: 1.5137862, g: 0.16423155, b: 0.24902017, a: 1}
+    - _Color: {r: 1, g: 0, b: 0.06511593, a: 1}
+    - _Color2: {r: 1, g: 1, b: 1, a: 0}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
     - _FoamColor: {r: 2.6683273, g: 0.66708183, b: 0.66708183, a: 1}
     - _SpecColor: {r: 0.2, g: 0.2, b: 0.2, a: 1}
